@@ -15,7 +15,7 @@ contract Lottery{
     }
 
     function participate() public payable { // for participating the users
-        require(msg.value == 1 ether, "Pay 1 Ether to partcipate"); // to participate, use must submit 1 Ether
+        require(msg.value == 100 wei, "Pay 1000 gwei to partcipate"); // to participate, use must submit 10000 gwei
         players.push(payable(msg.sender));
     }
 
@@ -46,7 +46,7 @@ contract Lottery{
 
 // their will be a manager to manage,
 
-// to participate, you have to submit 1 Ether,
+// to participate, you have to submit 10000 gwei,
 
 // the announce the winner, atleast three members should participate,
 

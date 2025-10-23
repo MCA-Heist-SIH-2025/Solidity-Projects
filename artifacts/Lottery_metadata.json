@@ -124,11 +124,11 @@
 	},
 	"sources": {
 		"contracts/Lottery.sol": {
-			"keccak256": "0x8a1276c15648d2874c35cf7378ef10dc3549537b4d7687b7e2573dfea852a28d",
+			"keccak256": "0xefa263119557d1edd9e54a4c8a25358eb9c985c4ac4b7db6478c89033a740c81",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://333735ef10642a432f20bd9d99f2ec474e01c14f69ab7345c85f757c694c20e6",
-				"dweb:/ipfs/QmdjQT2rDLqnZKD2CSFqG5AE96zCPTTxAcE4qCHQjpn7W2"
+				"bzz-raw://077529eccb78cd94e52af3ed3c567cf5a6fd2add404468ad698fb08d994981e7",
+				"dweb:/ipfs/QmfWHYoUsZk3zK9nm5ZGmnJ2Q4i5RrC4E7V3ho6poyXf7F"
 			]
 		}
 	},
