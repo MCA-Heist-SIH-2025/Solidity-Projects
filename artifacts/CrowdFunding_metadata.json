@@ -275,11 +275,11 @@
 	},
 	"sources": {
 		"contracts/CrowdFunding.sol": {
-			"keccak256": "0x755838fb7820d2ce84b805edb08a4928df2eac3b2b590139a514314466bbc85c",
+			"keccak256": "0x603ffa43f41b96cff6a1b9b2edebd4dbe50981a992150009be215c18118505ef",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://54b2a4660a62595cb70143e20e2206f1d070b9326cf091f2400097893e87fa01",
-				"dweb:/ipfs/QmXEZmxE2xL1J2G1QT1rsd8Y1MbhdChgQESZaWkcXXjrHm"
+				"bzz-raw://b2ec72cc68236450b1048757aa43e0ac5baa487d8e52d5731d2799ad2ca6fcb9",
+				"dweb:/ipfs/QmWGiVCEGwVeySaF5p2X22mSzH62SJWjpphktTppxUFfvA"
 			]
 		}
 	},
